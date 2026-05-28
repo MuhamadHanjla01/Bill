@@ -1,4 +1,4 @@
-# Himal Suppliers — Billing System 🇳🇵
+# Digital — Billing System 🇳🇵
 
 A modern, premium billing and invoicing web application built for **Himal Suppliers, Nepal**. Features 13% VAT calculation, Nepali (Bikram Sambat) date support, customer management, and beautiful dark/light themes.
 
@@ -77,4 +77,4 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## 👨‍💻 Author
 
-**Hanjla** — Built with ❤️ in Nepal
+**Muhamad Hanjla** — Built For Nepal
